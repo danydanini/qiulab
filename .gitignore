@@ -1,0 +1,13 @@
+# Python virtual environments
+ymazeVenv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# OS / editor cruft
+.DS_Store
+
+# Excel temp lock files
+~$*.xlsx
+temp.xlsx
