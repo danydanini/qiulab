@@ -1,5 +1,4 @@
 # Python virtual environments
-ymazeVenv/
 .venv/
 venv/
 __pycache__/
